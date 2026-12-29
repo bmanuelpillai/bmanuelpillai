@@ -12,4 +12,4 @@
 
 ### Outside of research
 
-- I'm also collaborating on [Moon Dogs](https://playmoondogs.com/), a space action game about dog astronauts
+- I'm also a collaborator on [Moon Dogs](https://playmoondogs.com/), a space action game about dog astronauts
