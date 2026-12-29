@@ -1,9 +1,15 @@
-- Hi, I’m Bevin Manuelpillai (@bmanuelpillai)
-- I am an infectious disease modeler
-- PhD student at Emory University
-- Member of EpiModel Research Lab (https://github.com/EpiModel/EpiModel)
+## Hi, I'm Bevin Manuelpillai (@bmanuelpillai)
 
-<!---
-bmanuelpillai/bmanuelpillai is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+### Research
+
+- Infectious disease modeler
+- PhD student in epidemiology at Emory University
+- Member of the [EpiModel Research Lab](https://github.com/EpiModel/EpiModel)
+
+### Writing
+
+- I write about epidemiology, thoughts on doing science, and the software tools I use on [Substack](https://substack.com/@bevinmanuelp)
+
+### Outside of research
+
+- I'm also collaborating on [Moon Dogs](https://playmoondogs.com/), a space action game about dog astronauts
