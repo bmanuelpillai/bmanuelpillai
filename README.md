@@ -8,8 +8,8 @@
 
 ### Writing
 
-- I write about epidemiology, thoughts on doing science, and the software tools I use on [Substack](https://substack.com/@bevinmanuelp)
+- I write about epidemiology, my thoughts on doing good science, and the software tools I use all on my [Substack](https://substack.com/@bevinmanuelp)
 
 ### Outside of research
 
-- I'm also a collaborator on [Moon Dogs](https://playmoondogs.com/), a space action game about dog astronauts
+- I am also a collaborator at [Play Moon Dogs](https://playmoondogs.com/) where we develop fun, dog-themed games!
